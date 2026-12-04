@@ -3,56 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ramovic Digital</title>
-<meta name="description" content="Ramovic Digital makes small, original mobile games and apps: Wintermere: Cozy Block Puzzle and Roomwise.">
+<title>Ramovic Digital – independent game studio, Chicago</title>
+<meta name="description" content="Ramovic Digital LLC is an independent game studio in Chicago making calm, original mobile games, starting with Wintermere: Cozy Block Puzzle.">
+<link rel="icon" href="/media/wintermere-icon-96.png">
 <style>
-  :root{--night:#141824;--night-2:#1c2130;--ember:#ff8c1a;--hot:#ffd84d;--snow:#f5f1e8;--ash:#8a8f9c}
+  :root{--night:#141824;--night-2:#1c2130;--line:#262c3b;--ember:#ff8c1a;--hot:#ffd84d;--snow:#f5f1e8;--ash:#8a8f9c}
   *{box-sizing:border-box}
-  html,body{margin:0;background:var(--night);color:var(--snow);font:17px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
-  body{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:40px 20px 56px}
-  .wrap{width:100%;max-width:560px}
-  h1{font-size:30px;margin:0 0 6px;letter-spacing:-.01em}
-  .tag{color:var(--ash);margin:0 0 36px}
-  h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--ash);margin:32px 0 12px}
-  .card{display:block;background:var(--night-2);border:1px solid #262c3b;border-radius:16px;padding:18px 20px;margin:0 0 12px;color:inherit;text-decoration:none}
-  .card:hover{border-color:var(--ember)}
-  .card b{font-size:19px;display:block;margin-bottom:4px}
-  .card span{color:#d9d4c8}
-  .card em{color:var(--hot);font-style:normal;font-size:14px;margin-left:8px}
+  html,body{margin:0;background:var(--night);color:var(--snow);font:17px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
   a{color:var(--hot)}
-  ul{padding-left:20px;margin:0}
-  li{margin:6px 0}
-  footer{margin-top:44px;font-size:14px;color:#5f6573}
+  header{border-bottom:1px solid var(--line)}
+  .bar{max-width:880px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand{color:var(--snow);text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.01em}
+  nav a{color:#d9d4c8;text-decoration:none;margin-left:18px;font-size:15px}
+  nav a:hover,nav a[aria-current]{color:var(--hot)}
+  main{max-width:880px;margin:0 auto;padding:36px 20px 24px}
+  h1{font-size:34px;line-height:1.2;margin:0 0 12px;letter-spacing:-.015em}
+  h2{font-size:24px;margin:44px 0 12px}
+  h3{font-size:18px;margin:24px 0 6px}
+  .lead{font-size:19px;color:#d9d4c8;max-width:640px}
+  .muted{color:var(--ash)}
+  .card{background:var(--night-2);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:16px 0}
+  .game{display:flex;gap:18px;align-items:center;margin-bottom:14px}
+  .game img{border-radius:18px;width:72px;height:72px}
+  .tag{display:inline-block;color:var(--night);background:var(--hot);border-radius:999px;font-size:13px;font-weight:600;padding:2px 10px}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+  .shots img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .grid .card{margin:0}
+  .btn{display:inline-block;background:var(--ember);color:#1a1206;font-weight:700;text-decoration:none;border-radius:12px;padding:10px 18px;margin-top:6px}
+  dl{margin:0} dt{font-weight:700;margin-top:18px} dd{margin:4px 0 0;color:#d9d4c8}
+  footer{border-top:1px solid var(--line);margin-top:48px}
+  footer .bar{font-size:14px;color:#6c7280;display:block}
+  footer a{color:#a9adb8}
+  @media (max-width:560px){h1{font-size:28px} nav a{margin-left:12px} .shots{grid-template-columns:repeat(3,1fr);gap:8px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>Ramovic Digital</h1>
-  <p class="tag">Small, original mobile games and apps made in Chicago by Edin Ramovic.</p>
+<header><div class="bar"><a class="brand" href="/">Ramovic Digital</a><nav><a href="/" aria-current="page">Home</a><a href="/about/">About</a><a href="/support/">Support</a><a href="/contact/">Contact</a></nav></div></header>
+<main>
+<h1>Small, original games for calm evenings</h1>
+<p class="lead">Ramovic Digital LLC is an independent game studio in Chicago. We design and publish mobile games for Android and iPhone that are easy to start, kind to your time, and complete without ads or tracking.</p>
 
-  <h2>Games</h2>
-  <a class="card" href="https://wintermeregame.com/">
-    <b>Wintermere: Cozy Block Puzzle <em>coming soon to Google Play</em></b>
-    <span>A small town in the cold. Lay the wood, pick your moment, and one Light can warm a whole street.</span>
-  </a>
-
-  <h2>Apps</h2>
-  <a class="card" href="https://play.google.com/store/apps/details?id=com.edinramovic.roomwise">
-    <b>Roomwise <em>in testing on Google Play</em></b>
-    <span>Know it fits before you buy: plan a room, place the furniture, and let Nova, the in-app assistant, check the layout.</span>
-  </a>
-
-  <h2>Privacy</h2>
-  <ul>
-    <li><a href="https://wintermeregame.com/privacy/">Wintermere: Cozy Block Puzzle privacy policy</a></li>
-    <li><a href="https://c200678-jpg.github.io/roomwise-privacy/">Roomwise privacy policy and account deletion</a></li>
-    <li><a href="/privacy/">Wintermere: Ember Blast privacy policy</a> (an earlier game, not released)</li>
-  </ul>
-
-  <h2>Contact</h2>
-  <p>Support, press and anything else: <a href="mailto:support@ramovicdigital.com">support@ramovicdigital.com</a></p>
-
-  <footer>© 2026 Ramovic Digital LLC, an Illinois limited liability company, Chicago. Games and apps made by Edin Ramovic.</footer>
+<h2>Our game</h2>
+<div class="card">
+  <div class="game"><img src="/media/wintermere-icon-96.png" alt="Wintermere app icon"><div><b style="font-size:21px">Wintermere: Cozy Block Puzzle</b><br><span class="tag">Coming soon to Google Play and the App Store</span></div></div>
+  <p>A small town in the cold, one street at a time. Lay wood into rows and columns, pick your moment, and touch Light: a well-built fire warms every window on the street. Fourteen streets, daily "Tonight's fire" boards, optional Challenges and an endless Free Play mode.</p>
+  <div class="shots">
+    <img src="/media/shot-1-ready.jpg" alt="A fire ready to light: full columns of wood and the Light button" loading="lazy">
+    <img src="/media/shot-2-firestorm.jpg" alt="A Firestorm burning across three lines" loading="lazy">
+    <img src="/media/shot-6-town.jpg" alt="The town map with every street warm" loading="lazy">
+  </div>
+  <p class="muted">Free to start, with one optional purchase that opens the whole town. No ads, no coins, no tracking.</p>
+  <a class="btn" href="https://wintermeregame.com/">Visit the Wintermere website</a>
 </div>
+
+<h2>How we make games</h2>
+<div class="grid">
+  <div class="card"><h3>One clear price</h3><p>Every game can be started for free. Paid content is a single, clear purchase, never energy timers or loot boxes.</p></div>
+  <div class="card"><h3>Privacy first</h3><p>No advertising, no tracking and no accounts. Progress is saved on your own phone. <a href="/support/#privacy">Our privacy policies</a></p></div>
+  <div class="card"><h3>Made by people</h3><p>Designed in Chicago and built with care, with commissioned music and sound from independent artists.</p></div>
+</div>
+
+<h2>Get in touch</h2>
+<p>Questions, support or press: <a href="mailto:support@ramovicdigital.com">support@ramovicdigital.com</a>. See <a href="/contact/">contact details</a> and <a href="/support/">player support</a>.</p>
+</main>
+<footer><div class="bar">© 2026 Ramovic Digital LLC, an Illinois limited liability company · 4422 N Ravenswood Ave #1094, Chicago, IL 60640, USA · <a href="mailto:support@ramovicdigital.com">support@ramovicdigital.com</a> · <a href="/support/#privacy">Privacy</a></div></footer>
 </body>
 </html>
