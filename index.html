@@ -5,7 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ramovic Digital – independent game studio, Chicago</title>
 <meta name="description" content="Ramovic Digital LLC is an independent game studio in Chicago making calm, original mobile games, starting with Wintermere: Cozy Block Puzzle.">
-<link rel="icon" href="/media/wintermere-icon-96.png">
+<link rel="icon" href="/media/wintermere-icon-180.png">
+<link rel="canonical" href="https://ramovicdigital.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ramovic Digital">
+<meta property="og:title" content="Ramovic Digital – independent game studio, Chicago">
+<meta property="og:description" content="Ramovic Digital LLC is an independent game studio in Chicago making calm, original mobile games, starting with Wintermere: Cozy Block Puzzle.">
+<meta property="og:url" content="https://ramovicdigital.com/">
+<meta property="og:image" content="https://ramovicdigital.com/media/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wintermere: a row of small houses with lit windows beside a frozen lake at night.">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root{--night:#141824;--night-2:#1c2130;--line:#262c3b;--ember:#ff8c1a;--hot:#ffd84d;--snow:#f5f1e8;--ash:#8a8f9c}
   *{box-sizing:border-box}
@@ -26,8 +37,15 @@
   .game{display:flex;gap:18px;align-items:center;margin-bottom:14px}
   .game img{border-radius:18px;width:72px;height:72px}
   .tag{display:inline-block;color:var(--night);background:var(--hot);border-radius:999px;font-size:13px;font-weight:600;padding:2px 10px}
-  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
-  .shots img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 10px;max-width:720px}
+  .shots figure{margin:0}
+  .shots a{display:block}
+  .shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+  .shots figcaption{font-size:13.5px;line-height:1.35;color:#b9b4a8;margin-top:7px;text-align:center}
+  .stores{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 2px}
+  .stores .btn{margin-top:0}
+  .btn.quiet{background:transparent;color:var(--hot);border:1px solid #4d4630}
+  .where{font-size:15px;color:#b9b4a8;margin:10px 0 0}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
   .grid .card{margin:0}
   .btn{display:inline-block;background:var(--ember);color:#1a1206;font-weight:700;text-decoration:none;border-radius:12px;padding:10px 18px;margin-top:6px}
@@ -35,38 +53,39 @@
   footer{border-top:1px solid var(--line);margin-top:48px}
   footer .bar{font-size:14px;color:#6c7280;display:block}
   footer a{color:#a9adb8}
-  @media (max-width:560px){h1{font-size:28px} nav a{margin-left:12px} .shots{grid-template-columns:repeat(3,1fr);gap:8px}}
+  @media (max-width:560px){h1{font-size:28px} nav a{margin-left:12px} .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px} .shots figure{flex:0 0 58%;scroll-snap-align:center}}
 </style>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="/">Ramovic Digital</a><nav><a href="/" aria-current="page">Home</a><a href="/about/">About</a><a href="/support/">Support</a><a href="/contact/">Contact</a></nav></div></header>
 <main>
 <h1>Small, original games for calm evenings</h1>
-<p class="lead">Ramovic Digital LLC is an independent game studio in Chicago. We design and publish mobile games for Android and iPhone that are easy to start, kind to your time, and complete without ads or tracking.</p>
+<p class="lead">Ramovic Digital LLC is an independent game studio in Chicago. We design and publish mobile games for Android and iPhone that are easy to start, kind to your time, and complete without ads or accounts.</p>
 
 <h2>Our game</h2>
 <div class="card">
-  <div class="game"><img src="/media/wintermere-icon-96.png" alt="Wintermere app icon"><div><b style="font-size:21px">Wintermere: Cozy Block Puzzle</b><br><span class="tag">Coming soon to Google Play and the App Store</span></div></div>
-  <p>A small town in the cold, one street at a time. Lay wood into rows and columns, pick your moment, and touch Light: a well-built fire warms every window on the street. Fourteen streets, daily "Tonight's fire" boards, optional Challenges and an endless Free Play mode.</p>
+  <div class="game"><img src="/media/wintermere-icon-180.png" alt="Wintermere app icon" width="72" height="72"><div><b style="font-size:21px">Wintermere: Cozy Block Puzzle</b><br><span class="tag">Out now in Australia and New Zealand</span></div></div>
+  <p>A small town in the cold, one street at a time. You fill lines of wood in a small shed. A full line catches fire and waits for you. Send it, and one window lights. Send two together and three light up; send three, and five do. Fourteen streets, a new "Tonight's fire" puzzle every evening, twelve Challenges and an endless Free Play mode.</p>
   <div class="shots">
-    <img src="/media/shot-1-ready.jpg" alt="A fire ready to light: full columns of wood and the Light button" loading="lazy">
-    <img src="/media/shot-2-firestorm.jpg" alt="A Firestorm burning across three lines" loading="lazy">
-    <img src="/media/shot-6-town.jpg" alt="The town map with every street warm" loading="lazy">
+    <figure><a href="/media/wintermere-1-lines-wait.jpg"><img src="/media/wintermere-1-lines-wait.jpg" width="644" height="1474" alt="Three full lines of wood glow in the shed and wait. Below them is the Send Fire button." loading="lazy"></a><figcaption>Full lines catch fire and wait.</figcaption></figure>
+    <figure><a href="/media/wintermere-2-send-fire.jpg"><img src="/media/wintermere-2-send-fire.jpg" width="644" height="1474" alt="The fire goes up from the three lines, and the windows of the houses above begin to light." loading="lazy"></a><figcaption>Send them together.</figcaption></figure>
+    <figure><a href="/media/wintermere-3-windows-lit.jpg"><img src="/media/wintermere-3-windows-lit.jpg" width="644" height="1474" alt="The shed is empty again. Above it the game says: 3 lines, 5 windows lit." loading="lazy"></a><figcaption>Three lines light five windows.</figcaption></figure>
   </div>
-  <p class="muted">Free to start, with one optional purchase that opens the whole town. No ads, no coins, no tracking.</p>
-  <a class="btn" href="https://wintermeregame.com/">Visit the Wintermere website</a>
+  <p>Free to start: the first four streets are yours for as long as you like. One purchase of US$4.99, paid once, opens the whole town. No ads, no coins, no account.</p>
+  <div class="stores"><a class="btn" href="https://apps.apple.com/app/wintermere-cozy-block-puzzle/id6843178850">Get it on the App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.ramovicdigital.firestorm">Get it on Google Play</a><a class="btn quiet" href="https://wintermeregame.com/">Visit the Wintermere website</a></div>
+  <p class="where">On both stores in Australia and New Zealand. Coming soon to more countries.</p>
 </div>
 
 <h2>How we make games</h2>
 <div class="grid">
-  <div class="card"><h3>One clear price</h3><p>Every game can be started for free. Paid content is a single, clear purchase, never energy timers or loot boxes.</p></div>
-  <div class="card"><h3>Privacy first</h3><p>No advertising, no tracking and no accounts. Progress is saved on your own phone. <a href="/support/#privacy">Our privacy policies</a></p></div>
+  <div class="card"><h3>One clear price</h3><p>Every game can be started for free. Paid content is a single, clear purchase, never energy timers or loot boxes. Wintermere's first four streets are free; US$4.99, paid once, opens the rest of the town.</p></div>
+  <div class="card"><h3>Privacy first</h3><p>No advertising and no accounts. Progress is saved on your own phone. Wintermere sends anonymous play counts automatically, which you can switch off at any time. <a href="/support/#privacy">Our privacy policies</a></p></div>
   <div class="card"><h3>Made by people</h3><p>Designed in Chicago and built with care, with commissioned music and sound from independent artists.</p></div>
 </div>
 
 <h2>Get in touch</h2>
 <p>Questions, support or press: <a href="mailto:support@ramovicdigital.com">support@ramovicdigital.com</a>. See <a href="/contact/">contact details</a> and <a href="/support/">player support</a>.</p>
 </main>
-<footer><div class="bar">© 2026 Ramovic Digital LLC, an Illinois limited liability company · 4422 N Ravenswood Ave #1094, Chicago, IL 60640, USA · <a href="mailto:support@ramovicdigital.com">support@ramovicdigital.com</a> · <a href="/support/#privacy">Privacy</a></div></footer>
+<footer><div class="bar">© 2026–2027 Ramovic Digital LLC, an Illinois limited liability company · 4422 N Ravenswood Ave #1094, Chicago, IL 60640, USA · <a href="mailto:support@ramovicdigital.com">support@ramovicdigital.com</a> · <a href="/support/#privacy">Privacy</a></div></footer>
 </body>
 </html>
